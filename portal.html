@@ -1,0 +1,117 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Online Services | Mission to Heaven Ministry</title>
+<meta name="description" content="Apply for membership, water baptism, minister and branch registration, or marriage at Mission to Heaven Ministry.">
+<link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Open+Sans:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:18px/1.6 Figtree,system-ui,sans-serif;background:#F1F5FC;color:#0E1A3A}
+h1,h2,h3{font-family:"Open Sans",Arial,sans-serif;line-height:1.2;margin:0 0 .4em}
+header{background:#3E2A22;color:#fff;border-bottom:4px solid #F9AA1E;text-align:center;padding:14px 16px 30px}
+header nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;max-width:960px;margin:0 auto 22px}
+header a{color:#FFC64D;padding:8px 0}h1{font-size:2rem}
+main{max-width:960px;margin:auto;padding:28px 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.card{background:#fff;border:2px solid #F9AA1E;border-radius:16px;padding:24px;display:flex;flex-direction:column;align-items:flex-start}
+.card svg{width:52px;height:52px;fill:none;stroke:#0B2F8A;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.card p{margin:0 0 18px;flex:1}
+.btn{display:block;width:100%;min-height:52px;padding:12px 20px;border:2px solid #F9AA1E;border-radius:30px;background:#F9AA1E;color:#2b1a12;font:600 1.05rem Figtree,system-ui,sans-serif;text-align:center;text-decoration:none;cursor:pointer;transition:background .2s}
+.btn:hover{background:#FFC64D}.plain{background:#fff;margin-top:10px}
+:focus-visible{outline:3px solid #0B2F8A;outline-offset:3px}
+section{margin-top:44px}
+ol.steps{list-style:none;padding:0;counter-reset:s}
+ol.steps li{counter-increment:s;display:flex;align-items:center;gap:14px;position:relative;padding:8px 0}
+ol.steps li::before{content:counter(s);flex:0 0 44px;height:44px;border-radius:50%;background:#3E2A22;color:#F9AA1E;display:grid;place-items:center;font-weight:600;z-index:1}
+ol.steps li:not(:last-child)::after{content:"";position:absolute;left:21px;top:50%;height:100%;border-left:2px solid #F9AA1E}
+.notice{background:#FFF6D9;border-left:6px solid #E39A0E;border-radius:8px;padding:20px}
+dialog{width:min(560px,calc(100% - 24px));max-height:88vh;border:3px solid #F9AA1E;border-radius:16px;padding:22px;color:#0E1A3A}
+dialog::backdrop{background:rgba(7,26,82,.7)}dialog[open]{animation:in .25s ease-out}
+@keyframes in{from{opacity:0;transform:translateY(12px)}}
+dialog li{margin-bottom:8px}
+label{display:block;margin:14px 0;font-weight:600}
+label input:not([type=checkbox]),select{display:block;width:100%;min-height:50px;padding:10px;margin-top:4px;font:inherit;font-weight:400;border:1px solid #7d8aad;border-radius:8px}
+.tick{font-weight:400}.tick input{width:22px;height:22px;vertical-align:middle;margin-right:8px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header>
+<nav aria-label="Main"><a href="index.html">Back to home page</a><a href="index.html#contact">Contact the church</a></nav>
+<h1>Online Services</h1>
+<div>Mission to Heaven Ministry. Choose a service to see what you need to bring, then apply.</div>
+</header>
+<main>
+<div class="grid">
+<article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-7 7-7s7 3 7 7M19 7v6M16 10h6"/></svg><h2>Membership Registration</h2><p>Become a recognised member of our church family.</p><button class="btn" data-s="member">Apply Now</button></article>
+<article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2s6 6.5 6 10.5a6 6 0 0 1-12 0C6 8.500 12 2 12 2zM3 21c3-2 6 2 9 0s6 2 9 0"/></svg><h2>Water Baptism Application</h2><p>Take your step of faith and apply to be baptised in water.</p><button class="btn" data-s="baptism">Apply Now</button></article>
+<article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v7M9 4.500h6M4 21V13l8-4 8 4v8M2 21h20M10 21v-5h4v5"/></svg><h2>Minister &amp; Affiliate Branch Registration</h2><p>Register as a minister and bring your church into affiliation with the ministry.</p><button class="btn" data-s="minister">Apply Now</button></article>
+<article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="14" r="6"/><circle cx="15" cy="14" r="6"/><path d="M10 4l2 3 2-3z"/></svg><h2>Marriage Application</h2><p>Apply to have your marriage solemnised through the church.</p><button class="btn" data-s="marriage">Apply Now</button></article>
+</div>
+<section><h2>How to apply</h2>
+<ol class="steps"><li>Select a service.</li><li>Review the requirements.</li><li>Complete the online application.</li><li>Submit the application.</li><li>Present the required physical documents.</li><li>Await review and approval by the church administration.</li></ol></section>
+<section class="notice"><h2>Important notice</h2><p>Submission of an application does not guarantee approval. All applications are subject to review and verification by the ministry's administration. Applicants will be contacted regarding the next steps.</p></section>
+</main>
+<dialog id="d" aria-labelledby="dt">
+<h2 id="dt"></h2><p><strong>Bring these documents to the church for verification.</strong> You do not need to upload anything.</p>
+<ul id="dl"></ul><p id="dn"></p>
+<button class="btn" id="go" type="button">Fill in the form</button>
+<form id="f" hidden>
+<p>All fields are required unless marked optional.</p><div id="fields"></div>
+<input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+<label class="tick"><input type="checkbox" name="Consent" value="Agreed" required> I confirm these details are true. I agree that the church may keep and use them to process this application, and that everyone named here has agreed. If I am under 18, my parent or guardian agrees.</label>
+<button class="btn" id="send">Submit application</button>
+</form>
+<p id="msg" class="notice" role="status" hidden></p>
+<button type="button" class="btn plain" id="close">Close</button>
+</dialog>
+<noscript><p style="padding:16px">Please turn on JavaScript to apply, or call the church office on 0721 997 042.</p></noscript>
+<script>
+/* ===== PASTE YOUR GOOGLE APPS SCRIPT WEB APP LINK HERE (keep the quotes) ===== */
+var SEND_URL="https://script.google.com/macros/s/AKfycbyPzUKRUpt7-eaVqdRTuTIwJL8Bb8lEeBgt-ioB0--B0CHZqFYTjXfSm4pq8t-bI__rbA/exec";
+/* Requirements. Church administration: please confirm these lists. */
+var S={
+member:["Membership Registration",["National ID or passport (original and copy)","For applicants under 18: birth certificate, and a parent's or guardian's ID"],"Applicants under 18 need a parent or guardian."],
+baptism:["Water Baptism Application",["National ID or passport (original and copy)","For applicants under 18: birth certificate, and a parent's or guardian's ID"],"Applicants under 18 need a parent or guardian. Please give your sponsor's name on the form."],
+minister:["Minister & Affiliate Branch Registration",["Copy of national ID or passport","Current passport-size photograph","Recommendation letter from a family member","Recommendation letter from a non-family member","Current curriculum vitae"],""],
+marriage:["Marriage Application",["Bride and groom: copy of national ID or passport","Bride and groom: current passport-size photograph","Two witnesses: copy of each one's national ID or passport","If divorced: divorce decree. If widowed: the late spouse's death certificate"],"Both the bride and the groom must be 18 or older."]
+};
+var person=['Full name','Gender~g','Date of birth~d','ID / passport number','Phone contact~t','Town / City','County / State','Nationality'];
+var guard='Parent or guardian name and phone (required if under 18)?';
+var couple=[];
+['Bride','Bridegroom'].forEach(function(w){couple.push('#'+w);['Full name','Phone~t','Date of birth~d','Marital status~m','Occupation','ID / passport number','Town / City','County / State','Nationality',"Father's full name","Mother's full name"].forEach(function(q){couple.push(w+': '+q)})});
+var Q={
+member:person.concat(['Occupation','Marital status~m','Salvation status~s','Next of kin (name and phone)',guard]),
+baptism:person.concat(['Full name of sponsor',guard]),
+minister:person.concat(['Occupation','Marital status~m','Name of spouse?','Name of church / ministry','Next of kin (name and phone)']),
+marriage:couple.concat(['#Wedding','Date of marriage~d','Place of marriage','#Witnesses','Witness 1: full name','Witness 2: full name'])
+};
+var O={g:['Male','Female'],m:['Single','Married','Divorced','Widowed'],s:['Born again','Not born again']};
+function $(i){return document.getElementById(i)}
+var d=$('d'),f=$('f'),go=$('go'),msg=$('msg'),key;
+function field(x){
+if(x.charAt(0)==='#')return'<h3>'+x.slice(1)+'</h3>';
+var opt=x.slice(-1)==='?';if(opt)x=x.slice(0,-1);
+var a=x.split('~'),n=a[0],t=a[1],at='name="'+n+'"'+(opt?'':' required');
+var h=O[t]?'<select '+at+'><option value="">Choose</option>'+O[t].map(function(o){return'<option>'+o+'</option>'}).join('')+'</select>':'<input '+at+' maxlength="200" type="'+(t==='d'?'date':t==='t'?'tel':'text')+'">';
+return'<label>'+n+(opt&&n.indexOf('required if')<0?' (optional)':'')+h+'</label>'}
+function say(t){msg.textContent=t;msg.hidden=false;msg.scrollIntoView({block:'nearest'})}
+document.querySelectorAll('[data-s]').forEach(function(b){b.onclick=function(){
+var s=S[b.dataset.s];
+if(key!==b.dataset.s){key=b.dataset.s;f.reset();$('fields').innerHTML=Q[key].map(field).join('')}
+$('dt').textContent=s[0];$('dn').textContent=s[2];
+$('dl').innerHTML=s[1].map(function(x){return'<li>'+x+'</li>'}).join('');
+f.hidden=true;go.hidden=false;go.style.display='';msg.hidden=true;d.showModal();d.scrollTop=0}});
+$('close').onclick=function(){d.close()};
+go.onclick=function(){go.style.display='none';f.hidden=false;f.querySelector('input,select').focus()};
+function under18(n){var e=f.elements[n],t=new Date();t.setFullYear(t.getFullYear()-18);return e&&new Date(e.value)>t}
+f.onsubmit=function(e){e.preventDefault();msg.hidden=true;
+var g=f.elements[guard.slice(0,-1)];
+if(key==='marriage'&&(under18('Bride: Date of birth')||under18('Bridegroom: Date of birth')))return say('Both the bride and the bridegroom must be 18 or older.');
+if(g&&under18('Date of birth')&&!g.value.trim())return say('Please add a parent or guardian name and phone.');
+if(SEND_URL.indexOf('https://')!==0)return say('Online applications are not open yet. Please contact the church office on 0721 997 042.');
+var data=new URLSearchParams(new FormData(f));data.append('service',key);
+var btn=$('send');btn.disabled=true;btn.textContent='Sending...';
+fetch(SEND_URL,{method:'POST',body:data}).then(function(r){return r.json()}).then(function(r){
+if(!r.ok)throw 0;f.reset();f.hidden=true;say('Your application has been received. Bring your documents to the church. You will be contacted about the next steps.')
+}).catch(function(){say('We could not confirm that your application was sent. Check your internet and try again, or call 0721 997 042.')
+}).then(function(){btn.disabled=false;btn.textContent='Submit application'})};
+</script></body></html>
